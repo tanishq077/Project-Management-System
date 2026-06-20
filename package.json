@@ -1,0 +1,24 @@
+{
+  "name": "project-management-system",
+  "version": "1.0.0",
+  "description": "just learning backend ",
+  "license": "ISC",
+  "author": "Tanishq Girare",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "prettier": "3.8.3"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dot-env": "^0.0.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.0"
+  }
+}
